@@ -1,0 +1,9 @@
+0: BMFO
+1: CFO
+2: CS
+3: HB
+4: MB
+5: OP
+6: SC
+7: SH
+8: SP
